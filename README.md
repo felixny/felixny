@@ -1,7 +1,7 @@
 # Felix
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-felixny.github.io-blue?style=for-the-badge\&logo=github)](https://felixny.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-felixny-blue?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/felix-n-6790b2ba)
+[![Portfolio](https://img.shields.io/badge/Portfolio-felixny.github.io-0366D6?style=for-the-badge&logo=github)](https://felixny.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-felixny-0A66C2?style=for-the-badge)](https://linkedin.com/in/felix-n-6790b2ba)
 [![Email](https://img.shields.io/badge/Email-felixynx%40gmail.com-red?style=for-the-badge\&logo=gmail)](mailto:felixynx@gmail.com)
 
 **Boston, MA** • Software Engineer • Open to opportunities
